@@ -175,7 +175,16 @@ gtag('config', 'G-84SQ382NSS');
   .dl-btns{display:flex;gap:12px;flex-wrap:wrap}
   @media(max-width:720px){.dl-card{flex-direction:column;align-items:stretch}.dl-cover{width:100%;height:150px;min-width:0}}
 </style>
-</head>
+<style>
+  .apps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+  .app{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 20px;transition:.2s}
+  .app:hover{border-color:#ffd2bd;transform:translateY(-3px);box-shadow:0 12px 30px rgba(20,23,29,.07)}
+  .app .an{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;background:rgba(255,90,31,.12);color:var(--accent);font-size:14px;font-weight:900;margin-bottom:12px}
+  .app b{display:block;font-size:15px;margin-bottom:7px;line-height:1.35}
+  .app p{font-size:13.2px;color:var(--muted);line-height:1.6}
+  @media(max-width:900px){.apps{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.apps{grid-template-columns:1fr}}
+</style></head>
 <body>
 
 
@@ -281,6 +290,23 @@ gtag('config', 'G-84SQ382NSS');
   </div>
 </section>
 
+<section class="alt">
+  <div class="wrap">
+    <h2 class="sec">Built for Any Job, Anywhere</h2>
+    <p class="sub">From whole-home backup to remote worksites — one tracked power station covers the jobs that generators and portable units cannot.</p>
+    <div class="apps">
+      <div class="app"><span class="an">01</span><b>Home &amp; Farmhouse Backup</b><p>Whole-house standby power. Officially rated to keep central air conditioning running for 2&ndash;4 days on a single charge.</p></div>
+      <div class="app"><span class="an">02</span><b>Construction Sites</b><p>Replace diesel generators with silent, zero-emission power for tools, welders and site lighting — day or night.</p></div>
+      <div class="app"><span class="an">03</span><b>Mines &amp; Tunnels</b><p>Fume-free operation in enclosed underground spaces, where exhaust from combustion generators is not an option.</p></div>
+      <div class="app"><span class="an">04</span><b>Agricultural Irrigation</b><p>Off-grid power for pumps and irrigation systems in remote fields, far from any fixed infrastructure.</p></div>
+      <div class="app"><span class="an">05</span><b>Airport Ground Support</b><p>Dependable GSE power for ground support equipment on the apron, with no noise or exhaust near passengers.</p></div>
+      <div class="app"><span class="an">06</span><b>Film &amp; Outdoor Events</b><p>Silent power for film sets, concerts and outdoor events — no generator rumble to spoil a shoot or a show.</p></div>
+      <div class="app"><span class="an">07</span><b>Remote EV Charging</b><p>Mobile emergency charging in the field: the integrated 11&nbsp;kW CCS1 gun brings an EV back to life off the grid.</p></div>
+      <div class="app"><span class="an">08</span><b>Disaster Relief</b><p>Rapid-deployment emergency power for shelters, medical equipment and recovery crews when the grid is down.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="specs" style="scroll-margin-top:90px">
   <div class="wrap">
     <h2 class="sec">Technical Specifications</h2>
@@ -362,7 +388,6 @@ gtag('config', 'G-84SQ382NSS');
       </div>
       <div>
         <h4>Featured</h4>
-        <a href="powertank.html">Power Tank All-Terrain Station</a>
         <a href="powertank.html">Power Tank All-Terrain Station</a>
         <a href="p01.html">P01 Power Station</a>
         <a href="p05.html">P05 Power Station</a>
